@@ -1,0 +1,28 @@
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# ===== 前端通用 (Vue/Node) =====
+myblog-frontend-master/node_modules/
+myblog-frontend-master/dist/
+myblog-frontend-master/.env.local
+myblog-frontend-master/.env.*.local
+myblog-frontend-master/npm-debug.log*
+myblog-frontend-master/yarn-debug.log*
+myblog-frontend-master/yarn-error.log*
+myblog-frontend-master/pnpm-debug.log*
+
+# ===== 后端通用 (Spring Boot/Maven) =====
+myblog-backend-master/target/
+myblog-backend-master/.env
+myblog-backend-master/log.*.log
+myblog-backend-master/*.log
+myblog-backend-master/hs_err_pid*.log
+myblog-backend-master/replay_pid*.log
+
+# 系统
+.DS_Store
+Thumbs.db
